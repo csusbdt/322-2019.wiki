@@ -37,22 +37,11 @@ Program readability is important because real­-world programs are read over and
 
 ## Grading
 
-Each assignment will carry the same weight when computing your final grade for the course. The following scale will be used to assign a letter grade.
+Your final course grade will be based on whether you master the topics
+presented in lecture by being able to write code and explain it to me.
+You are required to meet me once per week during your assigned lab period 
+to show me your programming experiments and answer my questions about it.
 
-|  Percent | Grade |
-|----------|-------|
-| 94 - 100 | A     |
-| 90 - 93  | A-    |
-| 87 - 89  | B+    |
-| 84 - 86  | B     |
-| 80 - 83  | B-    |
-| 77 - 79  | C+    |
-| 74 - 76  | C     |
-| 70 - 73  | C-    |
-| 67 - 69  | D+    |
-| 64 - 66  | D     |
-| 60 - 63  | D-    |
-| 0 - 59   | F     |
 
 ## Students with disabilities
 
