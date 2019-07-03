@@ -12,7 +12,7 @@ Final Exam:       Wednesday, 4:00 - 5:50 PM, CS 128
 
 ## Learning Objectives
 
-* Learn the basics of Web page development.
+* Learn the basics of Web page programing.
 * Improve research and programming skills.
 
 ## Readability Criteria for Source Code
@@ -41,7 +41,8 @@ Your final course grade will be based on whether you master the topics
 presented in lecture by being able to write code and explain it to me.
 You are required to meet me once per week during your assigned lab period 
 to show me your programming experiments and answer my questions about it.
-
+I will give you feedback about your work and let you know what you need to do 
+to better master the material and get the grade you want.
 
 ## Students with disabilities
 
