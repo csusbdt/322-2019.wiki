@@ -7,7 +7,7 @@ Lab A:            Tuesday 5:30 - 7:20 PM, JB 358
 Lab B:            Thursday 5:30 - 7:30 PM, JB 358
 Instructor:       "David Turner" <dturner@csusb.edu>
 Office hours:     by appointment, JB 340
-Final Exam:       Wednesday, 4:00 - 5:50 PM, CS 128
+Final Exam:       Wednesday, Dec 4, 4:00 - 5:50 PM, CS 128
 ~~~
 
 ## Learning Objectives
