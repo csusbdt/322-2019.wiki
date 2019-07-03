@@ -1,5 +1,5 @@
 __CSE 322 Web Page Programming Course Web Site__
 
-Information will be posted in this website throughout the course.
+Information will be posted on this website throughout Fall quarter.
 Start by reading the [[Syllabus]].
 
