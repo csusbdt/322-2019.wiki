@@ -12,16 +12,12 @@ Final Exam:       Wednesday, 4:00 - 5:50 PM, CS 128
 
 ## Learning Objectives
 
-* Learn Web application development.
+* Learn the basics of Web page development.
 * Improve research and programming skills.
 
-## Assignments/Labs
-
-In this course, you will complete a sequence of assignments. These assignments involve research, programming and problem solving. Lab sessions are available to help you with the assignments.
+## Readability Criteria for Source Code
 
 Program readability is important because real­-world programs are read over and over again in the process of fixing bugs and adding new functionality.  I will evaluate the readability of your code according to the following set of criteria.
-
-## Readability Criteria for Source Code
 
 | Criterion | Description |
 |-----------|-------------|
