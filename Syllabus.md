@@ -15,6 +15,14 @@ Final Exam:       Wednesday, Dec 4, 4:00 - 5:50 PM, CS 128
 * Learn the basics of Web page programing.
 * Improve research and programming skills.
 
+## Topics
+
+* HTTP
+* HTML
+* CSS
+* Javascript
+* Document object model (DOM)
+
 ## Readability Criteria for Source Code
 
 Program readability is important because real­-world programs are read over and over again in the process of fixing bugs and adding new functionality.  I will evaluate the readability of your code according to the following set of criteria.
@@ -44,13 +52,15 @@ to show me your programming experiments and answer my questions about it.
 I will give you feedback about your work and let you know what you need to do 
 to better master the material and get the grade you want.
 
-## Topics
+__Determination of Final Course Grade__
 
-* HTTP
-* HTML
-* CSS
-* Javascript
-* Document object model (DOM)
+| Topics Mastered                  | Grade |
+|----------------------------------|-------|
+| HTTP                             | F     |
+| HTTP, HTML                       | D     |
+| HTTP, HTML, CSS                  | C     |
+| HTTP, HTML, CSS, Javascript      | B     |
+| HTTP, HTML, CSS, Javascript, DOM | A     |
 
 ## Students with disabilities
 
