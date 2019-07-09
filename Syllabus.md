@@ -52,7 +52,7 @@ to show me your programming experiments and answer my questions about it.
 I will give you feedback about your work and let you know what you need to do 
 to better master the material and get the grade you want. If you already
 possess mastery of the course topics, you are welcome to demonstrate this
-to me in order to complete course requirements and lock in a final grade early.
+to me in order to lock in a final grade early.
 
 __Determination of Final Course Grade__
 
