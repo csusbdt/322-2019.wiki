@@ -2,7 +2,7 @@
 Course:           CSE 322 Web Page Programming
 Quarter:          Fall 2019
 Prerequisites:    CSE 202
-Lecture:          Monday/Wednesday 4:00 - 5:15 PM, CS 128
+Lecture:          Monday/Wednesday 4:00 - 5:15 PM, CG 110
 Lab A:            Tuesday 5:30 - 7:20 PM, JB 358
 Lab B:            Thursday 5:30 - 7:30 PM, JB 358
 Instructor:       "David Turner" <dturner@csusb.edu>
