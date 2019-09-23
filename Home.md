@@ -4,5 +4,5 @@ __CSE 322 Web Page Programming Course Web Site__
 Start by reading the [[Syllabus]].
 * [Zoom](https://csusb.zoom.us/)
 * [MDN Web Docs](https://developer.mozilla.org/en-US/docs/Web)
-* [css-tricks.com](https://css-tricks.com/)
+* [CSS Position Values](https://css-tricks.com/video-screencasts/110-quick-overview-of-css-position-values/)
 
