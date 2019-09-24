@@ -5,4 +5,5 @@ Start by reading the [[Syllabus]].
 * [Zoom](https://csusb.zoom.us/)
 * [MDN Web Docs](https://developer.mozilla.org/en-US/docs/Web)
 * [CSS Position Values](https://css-tricks.com/video-screencasts/110-quick-overview-of-css-position-values/)
+* [lecture 1 video](https://youtu.be/SwDLuV9hxcs)
 
