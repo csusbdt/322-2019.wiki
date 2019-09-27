@@ -7,4 +7,5 @@ Start by reading the [[Syllabus]].
 * [CSS Position Values](https://css-tricks.com/video-screencasts/110-quick-overview-of-css-position-values/)
 * [Lecture 1 Video](https://youtu.be/SwDLuV9hxcs)
 * [Lecture 2 Video](https://youtu.be/Fi7ir1rifn4)
+* [[CSS]]
 
