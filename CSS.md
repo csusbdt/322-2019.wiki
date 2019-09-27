@@ -15,3 +15,7 @@ __How to change css rules based on screen width.__
 <body>hi</body>
 </html>
 ~~~
+See [What is The Viewport?](https://www.w3schools.com/css/css_rwd_viewport.asp) and
+[CSS @media Rule](https://www.w3schools.com/cssref/css3_pr_mediaquery.asp).
+
+
