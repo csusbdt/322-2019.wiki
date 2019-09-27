@@ -1,18 +1,18 @@
 __How to change css rules based on screen width.__
-* On a PC, resize browser window to see 'hi' change between green and red.
-* On a phone, verify that 'hi' is red.
+* On a PC, resize browser window to see background change between green and red.
+* On a phone, verify that background is red.
 ~~~
 <html>
 <head>
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <style>
-    body { color: green; }
+    body { background-color: green; }
     @media screen and (max-width: 600px) {
-      body { color: red; }
+      body { background-color: red; }
     }
   </style>
 <head>
-<body>hi</body>
+<body></body>
 </html>
 ~~~
 See [What is The Viewport?](https://www.w3schools.com/css/css_rwd_viewport.asp) and
