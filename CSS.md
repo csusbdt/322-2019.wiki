@@ -1,5 +1,5 @@
-How to change css rules based on screen width.
-* On a PC, resize browser window to see effect.
+__How to change css rules based on screen width.__
+* On a PC, resize browser window to see 'hi' change between green and red.
 * On a phone, verify that 'hi' is red.
 ~~~
 <html>
