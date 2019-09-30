@@ -8,4 +8,6 @@ Start by reading the [[Syllabus]].
 * [Lecture 1 Video](https://youtu.be/SwDLuV9hxcs)
 * [Lecture 2 Video](https://youtu.be/Fi7ir1rifn4)
 * [[CSS]]
+* [caniuse.com](https://caniuse.com/)
+
 
