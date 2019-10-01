@@ -9,5 +9,7 @@ Start by reading the [[Syllabus]].
 * [Lecture 2 Video](https://youtu.be/Fi7ir1rifn4)
 * [[CSS]]
 * [caniuse.com](https://caniuse.com/)
+* [Lecture 3 Video](https://youtu.be/zyB171VNS8g)
+
 
 
