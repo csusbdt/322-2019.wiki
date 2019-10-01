@@ -1,4 +1,4 @@
-__How to change css rules based on screen width.__
+__How to change css rules based on screen width__
 * On a PC, resize browser window to see background change between green and red.
 * On a phone, verify that background is red.
 * On a phone, remove the meta tag and verify that background is green.
