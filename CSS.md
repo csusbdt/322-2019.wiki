@@ -27,6 +27,8 @@ __How to center something__
   </div>
 </div>
 ~~~
+For images, replace the inner div with an img element,
+and there is no need to declare as inline-block.
 See [How to center things with style in CSS](https://www.freecodecamp.org/news/how-to-center-things-with-style-in-css-dc87b7542689/).
 
 
