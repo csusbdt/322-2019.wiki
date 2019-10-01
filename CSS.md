@@ -22,7 +22,7 @@ See [What is The Viewport?](https://www.w3schools.com/css/css_rwd_viewport.asp) 
 __How to center something__
 ~~~
 <div style="text-align: center">
-  <div style="width: 300px; display: inline-block">
+  <div style="width: 250px; display: inline-block">
     Now is the time for all good men to come to come to the aid of their party.
   </div>
 </div>
