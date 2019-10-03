@@ -11,6 +11,7 @@ Start by reading the [[Syllabus]].
 * [caniuse.com](https://caniuse.com/)
 * [Lecture 3 Video](https://youtu.be/zyB171VNS8g)
 * [[Game Programming]]
+* [Lecture 4 Video](https://youtu.be/yEvqbq49dEQ)
 
 
 
