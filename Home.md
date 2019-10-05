@@ -12,6 +12,6 @@ Start by reading the [[Syllabus]].
 * [Lecture 3 Video](https://youtu.be/zyB171VNS8g)
 * [[Game Programming]]
 * [Lecture 4 Video](https://youtu.be/yEvqbq49dEQ)
-
+* [interesting CSS](http://jsfiddle.net/hqZt6/6/)
 
 
