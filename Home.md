@@ -12,6 +12,9 @@ Start by reading the [[Syllabus]].
 * [Lecture 3 Video](https://youtu.be/zyB171VNS8g)
 * [[Game Programming]]
 * [Lecture 4 Video](https://youtu.be/yEvqbq49dEQ)
+
+__Look at__
 * [interesting CSS](http://jsfiddle.net/hqZt6/6/)
+* [HTMLImageElement.naturalWidth](https://developer.mozilla.org/en-US/docs/Web/API/HTMLImageElement/Image)
 
 
