@@ -12,6 +12,7 @@ Start by reading the [[Syllabus]].
 * [Lecture 3 Video](https://youtu.be/zyB171VNS8g)
 * [[Game Programming]]
 * [Lecture 4 Video](https://youtu.be/yEvqbq49dEQ)
+* [Single Line Comments (//) in CSS](https://www.xanthir.com/b4U10)
 
 __Look at__
 * [interesting CSS](http://jsfiddle.net/hqZt6/6/)
