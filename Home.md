@@ -14,6 +14,7 @@ Start by reading the [[Syllabus]].
 * [Lecture 4 Video](https://youtu.be/yEvqbq49dEQ)
 * [Single Line Comments (//) in CSS](https://www.xanthir.com/b4U10)
 * [Lecture 5 Video](https://youtu.be/lheXuIkpyPw)
+* [Lecture 6 Video](https://youtu.be/Uu-qFbv3bA8)
 
 __Look at__
 * [interesting CSS](http://jsfiddle.net/hqZt6/6/)
