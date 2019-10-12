@@ -19,7 +19,7 @@ Start by reading the [[Syllabus]].
 __Look at__
 * [interesting CSS](http://jsfiddle.net/hqZt6/6/)
 * [HTMLImageElement.naturalWidth](https://developer.mozilla.org/en-US/docs/Web/API/HTMLImageElement/Image)
-* <s>[A Complete Guide to Grid](https://css-tricks.com/snippets/css/complete-guide-grid/)</s>
+* [A Complete Guide to Grid](https://css-tricks.com/snippets/css/complete-guide-grid/)
 * [CSS Grid: No Nonsense Layouts](https://testdriven.io/blog/css-grid/)
 
 
