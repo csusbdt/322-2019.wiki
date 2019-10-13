@@ -1,3 +1,5 @@
+You should be able to answer the following questions about Javascript.
+
 1. The property with name _prototype_ is automatically
 attached to what type of objects?  Describe when it is
 automatically attached.
