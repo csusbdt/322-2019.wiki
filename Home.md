@@ -22,6 +22,6 @@ __Look at__
 * [A Complete Guide to Flexbox](https://css-tricks.com/snippets/css/a-guide-to-flexbox/)
 * [A Complete Guide to Grid](https://css-tricks.com/snippets/css/complete-guide-grid/)
 * [CSS Grid: No Nonsense Layouts](https://testdriven.io/blog/css-grid/)
-
+* [How to resize a video to make it smaller with FFmpeg](https://superuser.com/a/1297868)
 
 
