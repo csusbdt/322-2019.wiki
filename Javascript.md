@@ -8,10 +8,10 @@ automatically attached.
 objects's prototype?
 
 3. The prototype of an object is a:
-    a) class
-    b) object
-    c) function
-    d) figure of speech
+    * class
+    * object
+    * function
+    * figure of speech
 
 4. Demonstrate with a simple example how the map function of Arrays works.
 
