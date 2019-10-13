@@ -1,0 +1,13 @@
+1. The property with name _prototype_ is automatically
+attached to what type of objects?  Describe when it is
+automatically attached.
+
+2. What is the name of the property that refers to an
+objects's prototype?
+
+3. The prototype of an object is a:
+    a) class
+    b) object
+    c) function
+    d) figure of speech
+
