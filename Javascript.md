@@ -7,7 +7,7 @@ automatically attached.
 2. What is the name of the property that refers to an
 objects's prototype?
 
-3. The prototype of an object is (a) a class, (b) an object, (3) a function, (4) a figure of speech.
+3. The prototype of an object is (a) a class, (b) an object, (3) a function, or (4) a figure of speech?
 
 4. Demonstrate with a simple example how the _map_ function of Arrays works.
 
