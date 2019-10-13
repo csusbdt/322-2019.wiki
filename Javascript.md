@@ -14,3 +14,5 @@ objects's prototype?
 5. Demonstrate with a simple example how the _split_ function of Strings works.
 
 6. Demonstrate with a simple example how the _setTimout_ function works.
+
+7. Demonstrate how to use _console.assert()_.
