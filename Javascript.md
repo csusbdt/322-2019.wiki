@@ -13,3 +13,8 @@ objects's prototype?
     c) function
     d) figure of speech
 
+4. Demonstrate with a simple example how the map function of Arrays works.
+
+5. Demonstrate with a simple example how the split function of Strings works.
+
+6. Demonstrate with a simple example how the setTimout function works.
