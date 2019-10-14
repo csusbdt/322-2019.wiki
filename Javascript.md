@@ -1,3 +1,6 @@
+The constructor property is confusing and not usually needed.
+See [Object.prototype.constructor](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Object/constructor).
+
 You should be able to answer the following questions about Javascript.
 
 1. The property with name _prototype_ is automatically
