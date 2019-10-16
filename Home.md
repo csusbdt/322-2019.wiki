@@ -25,5 +25,7 @@ __Look at__
 * [A Complete Guide to Grid](https://css-tricks.com/snippets/css/complete-guide-grid/)
 * [CSS Grid: No Nonsense Layouts](https://testdriven.io/blog/css-grid/)
 * [How to resize a video to make it smaller with FFmpeg](https://superuser.com/a/1297868)
+* [AudioNode](https://developer.mozilla.org/en-US/docs/Web/API/AudioNode) and [AudioContext](https://developer.mozilla.org/en-US/docs/Web/API/AudioContext)
+
 
 
