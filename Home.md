@@ -17,6 +17,7 @@ Start by reading the [[Syllabus]].
 * [Lecture 6 Video](https://youtu.be/Uu-qFbv3bA8)
 * [[Javascript]]
 * [Lecture 7 Video](https://youtu.be/xAL2sqibFzU)
+* [Lecture 8 Video](https://youtu.be/jMr-Ef45Nmo)
 
 __Look at__
 * [interesting CSS](http://jsfiddle.net/hqZt6/6/)
