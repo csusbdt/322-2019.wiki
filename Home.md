@@ -27,6 +27,7 @@ __Look at__
 * [CSS Grid: No Nonsense Layouts](https://testdriven.io/blog/css-grid/)
 * [How to resize a video to make it smaller with FFmpeg](https://superuser.com/a/1297868)
 * [AudioNode](https://developer.mozilla.org/en-US/docs/Web/API/AudioNode) and [AudioContext](https://developer.mozilla.org/en-US/docs/Web/API/AudioContext)
+* [Using Touch Events with the HTML5 Canvas](http://bencentra.com/code/2014/12/05/html5-canvas-touch-events.html)
 
 
 
