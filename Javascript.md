@@ -20,6 +20,6 @@ objects's prototype?
 
 7. Demonstrate how to use _console.assert()_.
 
-8. Provide code that demonstrates the _bind_ function.
+8. Demonstrate the _bind_ function.
 
 
