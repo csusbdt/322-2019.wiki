@@ -19,3 +19,7 @@ objects's prototype?
 6. Demonstrate with a simple example how the _setTimout_ function works.
 
 7. Demonstrate how to use _console.assert()_.
+
+8. Provide code that demonstrates the _bind_ function.
+
+
