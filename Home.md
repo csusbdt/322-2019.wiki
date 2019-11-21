@@ -24,6 +24,8 @@ Start by reading the [[Syllabus]].
 * [Lecture 12 Video](https://youtu.be/z18Av47Jexw)
 * Lecture 13 not posted
 * [Lecture 14 Video](https://youtu.be/5mk4DUVWLpE)
+* [Lecture 15 Video, Part A](https://youtu.be/xnWUHcdLrhs)
+* [Lecture 15 Video, Part B]()
 
 __Look at__
 * [interesting CSS](http://jsfiddle.net/hqZt6/6/)
